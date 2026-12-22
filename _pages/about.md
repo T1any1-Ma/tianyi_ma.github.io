@@ -75,3 +75,4 @@ D. Huang, F. Xue, X. Li, <strong>Tianyi Ma</strong>, Y. Zhou
 <li>Zero-shot anomaly detection and segmentation</li>
 <li>Multi-class anomaly classification and novel class discovery</li>
 </ul>
+<!-- Update homepage -->
