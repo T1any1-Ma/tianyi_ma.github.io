@@ -1,58 +1,77 @@
 ---
 permalink: /
-title: ""
-excerpt: ""
+title: "Tianyi Ma"
+excerpt: "Tianyi Ma studies industrial anomaly detection at Huazhong University of Science and Technology."
 author_profile: true
-redirect_from: 
+show_scholar_stats: false
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<span class="anchor" id="about-me"></span>
 
-<span class='anchor' id='about-me'></span>
+<h1>Tianyi Ma</h1>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+<p>I am a Ph.D. student at Huazhong University of Science and Technology (HUST) in Wuhan, China. I study how computer vision models can find defects in industrial images without labeled examples and group newly discovered defects into categories.</p>
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+<ul class="tm-list">
+<li><span class="tm-date">2024 – Present</span><span>Ph.D. student in Electronic Information Engineering, HUST</span></li>
+<li><span class="tm-date">2020 – 2024</span><span>B.Eng. in Electronics Engineering, HUST</span></li>
+<li><span class="tm-date">Jul – Sep 2023</span><span>Computer Vision Algorithm Engineer Intern, Data Department III, Chang Guang Satellite Technology Co., Ltd., Changchun</span></li>
+<li><span class="tm-date">Jul – Sep 2022</span><span>Test Engineering Intern, Testing Technology Department, Chang Guang Satellite Technology Co., Ltd., Changchun</span></li>
+</ul>
 
+<h1 id="papers">🔥 Papers</h1>
 
-# 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+<ol class="tm-papers">
+<li>
+<strong class="tm-title">AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection</strong><br>
+<strong>Tianyi Ma</strong>, Feng Xue, Dayou Huang, Xurui Li, Shilei Zeng, Yuyi Tian, Yu Zhou<br>
+<em>Pattern Recognition, 183, Part A, 114810 (2027)</em><br>
+<a href="https://doi.org/10.1016/j.patcog.2026.114810" rel="noopener noreferrer" target="_blank">[Paper]</a> &nbsp; <a href="https://arxiv.org/abs/2612.23687" rel="noopener noreferrer" target="_blank">[arXiv]</a> &nbsp; <a href="https://github.com/HUST-SLOW/AnoCalib" rel="noopener noreferrer" target="_blank">[Project]</a>
+</li>
+<li>
+<strong class="tm-title">Focus and Supplement: Dual-Enhanced Vision Transformer for Multi-Class Anomaly Classification</strong><br>
+Xurui Li, Enjie Xu, Chenzhou Li, Shilei Zeng, Dayou Huang, <strong>Tianyi Ma</strong>, Yu Zhou<br>
+<em>AAAI Conference on Artificial Intelligence (AAAI 2027)</em><br>
+<a href="https://arxiv.org/abs/2609.33353" rel="noopener noreferrer" target="_blank">[Paper]</a> &nbsp; <a href="https://github.com/HUST-SLOW/MACO" rel="noopener noreferrer" target="_blank">[Code]</a>
+</li>
+</ol>
 
-# 📝 Publications 
+<h2 class="tm-review">Under Review</h2>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<ol class="tm-papers">
+<li>
+<strong class="tm-title">AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models</strong><br>
+<strong>Tianyi Ma</strong>, X. Xu, X. Li, D. Huang, Y. Zhou
+</li>
+<li>
+<strong class="tm-title">Realign Prototypes and Mitigate Interference: Novel Class Discovery for Multi-Class Anomaly Classification</strong><br>
+X. Li, C. Li, D. Huang, <strong>Tianyi Ma</strong>, Y. Zhou
+</li>
+<li>
+<strong class="tm-title">CoRAL: Confidence Ordered Learning for Binary Industrial Anomaly Classification</strong><br>
+X. Li, C. Li, <strong>Tianyi Ma</strong>, D. Huang, Y. Zhou
+</li>
+<li>
+<strong class="tm-title">AnoRefiner: Anomaly-Aware Group-Wise Refinement for Zero-Shot Industrial Anomaly Segmentation</strong><br>
+D. Huang, F. Xue, X. Li, <strong>Tianyi Ma</strong>, Y. Zhou
+</li>
+</ol>
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+<h1 id="honors-and-awards">🎖 Honors and Awards</h1>
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+<ul class="tm-list">
+<li><span class="tm-date">2025</span><span>Ph.D. Scholarship</span></li>
+<li><span class="tm-date">2024</span><span>Outstanding Graduate</span></li>
+<li><span class="tm-date">2022</span><span>Fangu Electronics Scholarship</span></li>
+</ul>
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
+<h1 id="interests">Interests</h1>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
-
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
-
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+<ul class="tm-list">
+<li>Computer vision and artificial intelligence for industrial inspection</li>
+<li>Zero-shot anomaly detection and segmentation</li>
+<li>Multi-class anomaly classification and novel class discovery</li>
+</ul>
