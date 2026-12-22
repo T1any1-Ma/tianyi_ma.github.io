@@ -1,60 +1,40 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
-
-# Site Settings
+# AcadHomepage · Tianyi Ma
+# GitHub Pages 项目站点。baseurl 与仓库名大小写保持一致，末尾不加斜杠。
 title: "Tianyi Ma"
-description:
-repository: "T1any1-Ma/T1any1-Ma-homepage.github.io"
+description: "Ph.D. Student in Electronic Information Engineering"
+repository: "T1any1-Ma/tianyi_ma.github.io"
 url: "https://t1any1-ma.github.io"
-baseurl: "/T1any1-Ma-homepage.github.io"
+baseurl: "/tianyi_ma.github.io"
 
+# 个人资料。未填写的字段保留为空，模板会隐藏对应链接。
 author:
   name: "Tianyi Ma"
   avatar: "https://avatars.githubusercontent.com/u/75725912?v=4"
-  bio:
-  location:
+  bio: "Huazhong University of Science and Technology"
+  location: "Wuhan, China"
   employer:
-  email:
-  github:
-  googlescholar:
-  linkedin:
+  email:           D202481253@hust.edu.cn
+  github:          T1any1-Ma
+  googlescholar:   https://scholar.google.com/citations?hl=zh-CN&user=yEc7MCYAAAAJ
+  linkedin:        # 个人主页中的用户名
   orcid:
   dblp:
   researchgate:
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : # e.g., "github username"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         : # e.g., "linkedin username"
-  dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
-  twitter          : 
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
+  pubmed:
+  uri:
+  twitter:
+  weibo:
 
+# 该选项仅控制引用统计数据的读取方式。Google Scholar ID 由仓库的 Actions 单独配置。
+google_scholar_stats_use_cdn: true
 
-# Reading Files
+# 网站分析和搜索引擎验证
+google_analytics_id:
+google_site_verification:
+bing_site_verification:
+baidu_site_verification:
+
+# 首页源文件为 _pages/about.md，需将 _pages 纳入构建。
 include:
   - .htaccess
   - _pages
@@ -92,16 +72,14 @@ keep_files:
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
-
-# Conversion
+# 文本转换
 markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
-
-# Markdown Processing
+# Markdown 解析
 kramdown:
   input: GFM
   hard_wrap: false
@@ -112,9 +90,8 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
-# Defaults
+# 默认布局
 defaults:
-  # _pages
   - scope:
       path: ""
       type: pages
@@ -122,36 +99,33 @@ defaults:
       layout: default
       author_profile: true
 
-
 # Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed
 
-
-# Outputting
+# 固定链接与时区
 permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Shanghai
 
-
-# Plugins
+# Jekyll 插件
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
   - jekyll-redirect-from
-# mimic GitHub Pages with --safe
+
+# 本地安全模式下允许的插件
 whitelist:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
+  - jekyll-redirect-from
   - jemoji
 
-
-# HTML Compression
-# - http://jch.penibelst.de/
+# HTML 压缩
 compress_html:
   clippings: all
   ignore:
